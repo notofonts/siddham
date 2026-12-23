@@ -1006,7 +1006,7 @@ name = ss03;
 notes = "Name: Large AI and AU matra (warabi ten)";
 },
 {
-code = "sub y-sidd.ra by y-sidd.ra.ss05;\012sub ja-sidd.ini ny-sidd by seed_ja_nn-sidd;\012\012# I think this is also true\012sub [uMatra-sidd.stem uuMatra-sidd.stem uMatra-sidd.ra uuMatra-sidd.ra uMatraAlt-sidd] by [uMatra-sidd uuMatra-sidd uMatra-sidd uuMatra-sidd uMatra-sidd];\012";
+code = "sub y-sidd.ra by y-sidd.ra.ss05;\012sub ja-sidd.ini ny-sidd by seed_ja_nn-sidd;\012\012# I think this is also true\012sub [uMatra-sidd.stem uuMatra-sidd.stem uMatra-sidd.ra uuMatra-sidd.ra] by [uMatra-sidd uuMatra-sidd uMatra-sidd uuMatra-sidd];\012";
 name = ss05;
 notes = "Name: Alternate form of rya and jna";
 },
