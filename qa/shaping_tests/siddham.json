@@ -79,6 +79,24 @@
             "expectation": "uni25CC=0+594|uni115DC=0@-552,-20+0|uni25CC=2+594|uni115DD=2@-517,-76+0",
             "note": "googlefonts/noto-fonts#2146",
             "only": "NotoSansSiddham-Regular.ttf"
+        },
+        {
+            "input": "𑖮𑖲𑖽 𑖮𑗜𑖽",
+            "expectation": "uni115AE.ini=0+722|uni115B2=0@-824,90+0|uni115BD=0@-499,0+0|space=3+200|uni115AE.ini=4+722|uni115DC=4@-646,126+0|uni115BD=4@-499,0+0",
+            "only": "NotoSansSiddham-Regular.ttf",
+            "features": {
+                "ss05": true
+            },
+            "note": "ss05 preserves the cloud and warbler forms of huṃ"
+        },
+        {
+            "input": "𑖨𑖿𑖧𑖲 𑖨𑖿𑖧𑖳",
+            "expectation": "uni115A8.ini=0+648|uni11595115BF.ra.001=0@-615,-201+0|uni115B2=0@-521,-264+0|space=4+200|uni115A8.ini=5+648|uni11595115BF.ra.001=5@-615,-201+0|uni115B3=5@-521,-264+0",
+            "only": "NotoSansSiddham-Regular.ttf",
+            "features": {
+                "ss05": true
+            },
+            "note": "#19: ss05 keeps the adjusted vowels in ryu and ryū"
         }
     ]
 }
