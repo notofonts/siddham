@@ -79,6 +79,12 @@
             "expectation": "uni25CC=0+594|uni115DC=0@-552,-20+0|uni25CC=2+594|uni115DD=2@-517,-76+0",
             "note": "googlefonts/noto-fonts#2146",
             "only": "NotoSansSiddham-Regular.ttf"
+        },
+        {
+            "input": "𑖗𑖿𑖗𑖱",
+            "expectation": "uni11597.ini=0+596|uni115DB115BF=0@-596,-455+0|uni115B1.wide2=0+345",
+            "note": "#22: apply the distance adjustment only once in ññī",
+            "only": "NotoSansSiddham-Regular.ttf"
         }
     ]
 }
